@@ -72,4 +72,4 @@ Los bloques combinacionales de suma, resta y comparación forman el núcleo de l
 
 ---
 
-[🏠 Volver a la Portada](../README.md) | [◀ Semana Anterior](semana-03.md)
+[🏠 Volver a la Portada](../README.md) | [◀ Semana Anterior](semana-03.md) | [Siguiente Semana ▶](semana-05.md)
