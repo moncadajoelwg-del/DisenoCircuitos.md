@@ -22,16 +22,16 @@ Este repositorio va desde la representación de la información, las compuertas,
 - Diseñar máquinas de estados finitos de Moore y Mealy.
 
 ## Menú de navegación
-| Semana | Temas clave | |Enlace |
+| Semana | Temas clave | | Enlace |
 | :---: | :--- | :---: | :---: |
 | 1 | ![Sistemas numéricos](https://img.shields.io/badge/-Sistemas%20num%C3%A9ricos-blue) ![Complemento a dos](https://img.shields.io/badge/-Complemento%20a%20dos-blue) ![BCD/Gray/ASCII](https://img.shields.io/badge/-BCD%20%7C%20Gray%20%7C%20ASCII-blue) ![74LS](https://img.shields.io/badge/-Compuertas%2074LS-blue) | 👉 | [Abrir](docs/semana-01.md) |
 | 2 | ![Postulados](https://img.shields.io/badge/-Postulados%20y%20De%20Morgan-orange) ![SOP/POS](https://img.shields.io/badge/-SOP%20%7C%20POS-orange) ![Alarma](https://img.shields.io/badge/-Caso%20alarma%203%20sensores-orange) | ➡️ | [Abrir](docs/semana-02.md) |
 | 3 | ![Karnaugh](https://img.shields.io/badge/-Mapas%20de%20Karnaugh-purple) ![Don't care](https://img.shields.io/badge/-Condiciones%20indiferentes-purple) ![NAND/NOR](https://img.shields.io/badge/-NAND%20%7C%20NOR%20universales-purple) | 👉 | [Abrir](docs/semana-03.md) |
 | 4 | ![Sumadores](https://img.shields.io/badge/-Semisumador%20y%20sumador%20completo-red) ![Ripple Carry](https://img.shields.io/badge/-Ripple%20Carry-red) ![Resta C2](https://img.shields.io/badge/-Resta%20C2-red) ![Comparador y ALU](https://img.shields.io/badge/-Comparador%20y%20ALU-red) | ➡️ | [Abrir](docs/semana-04.md) |
-| 5 | MUX, DEMUX, codificador, decodificador, 7 segmentos | 👉 | [Abrir](docs/semana-05.md) |
-| 7 | Latches SR y D, reloj y 555 | ➡️ | [Abrir](docs/semana-07.md) |
-| 8 | Flip-flops D, JK y T, conversiones y cronogramas | 👉 | [Abrir](docs/semana-08.md) |
-| 9 | Máquinas de estados Moore y Mealy | ➡️ | [Abrir](docs/semana-09.md) |
+| 5 | ![MUX/DEMUX](https://img.shields.io/badge/-MUX%20%7C%20DEMUX-green) ![Codificador/Decodificador](https://img.shields.io/badge/-Codificador%20y%20decodificador-green) ![7 segmentos](https://img.shields.io/badge/-Display%207%20segmentos-green) | 👉 | [Abrir](docs/semana-05.md) |
+| 7 | ![Latches](https://img.shields.io/badge/-Latches%20SR%20y%20D-008080) ![Reloj](https://img.shields.io/badge/-Se%C3%B1al%20de%20reloj-008080) ![555](https://img.shields.io/badge/-Temporizador%20555-008080) | ➡️ | [Abrir](docs/semana-07.md) |
+| 8 | ![Flip-flops](https://img.shields.io/badge/-Flip--flops%20D%2C%20JK%20y%20T-yellow) ![Conversiones](https://img.shields.io/badge/-Conversiones-yellow) ![Cronogramas](https://img.shields.io/badge/-Cronogramas-yellow) | 👉 | [Abrir](docs/semana-08.md) |
+| 9 | ![FSM](https://img.shields.io/badge/-M%C3%A1quinas%20de%20estados-blueviolet) ![Moore/Mealy](https://img.shields.io/badge/-Moore%20%7C%20Mealy-blueviolet) | ➡️ | [Abrir](docs/semana-09.md) |
 
 ## Referencias bibliográficas (fuentes del sílabo)
 
